@@ -1,0 +1,28 @@
+{
+  "name": "Luma Line \u2022 Rhythm Runner",
+  "short_name": "Luma Line",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#100c32",
+  "theme_color": "#100c32",
+  "icons": [
+    {
+      "src": "icon192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "id": "./index.html",
+  "orientation": "any",
+  "categories": [
+    "games",
+    "music"
+  ],
+  "description": "One-touch rhythm runner with 100 stages from Easy to Impossible."
+}
